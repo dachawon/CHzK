@@ -1,5 +1,5 @@
 plugins {
-	id 'java' // 안전을 위해 명시적으로 추가
+	id 'java'
 	id 'net.fabricmc.fabric-loom' version "${loom_version}"
 	id 'maven-publish'
 }
@@ -13,7 +13,6 @@ repositories {
 }
 
 loom {
-	// 우리가 템플릿에 추가해야 하는 유일한 부분입니다.
 	splitEnvironmentSourceSets()
 	mods {
 		"chzk" {
@@ -24,19 +23,35 @@ loom {
 }
 
 dependencies {
-	// 원본 템플릿의 방식(implementation)을 그대로 따릅니다!
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Pure-Java WebP decoding for Chzzk emotes
+	def twelvemonkeysVersion = "3.15.3"
+	[
+			"com.twelvemonkeys.imageio:imageio-webp:${twelvemonkeysVersion}",
+			"com.twelvemonkeys.imageio:imageio-core:${twelvemonkeysVersion}",
+			"com.twelvemonkeys.imageio:imageio-metadata:${twelvemonkeysVersion}",
+			"com.twelvemonkeys.common:common-lang:${twelvemonkeysVersion}",
+			"com.twelvemonkeys.common:common-io:${twelvemonkeysVersion}",
+			"com.twelvemonkeys.common:common-image:${twelvemonkeysVersion}"
+	].each { dep ->
+		implementation dep
+		include dep
+	}
 }
 
 processResources {
-	def version = project.version
-	inputs.property "version", version
+	def props = [
+			version             : project.version,
+			minecraft_dependency: project.minecraft_dependency
+	]
+	inputs.properties props
 
 	filesMatching("fabric.mod.json") {
-		expand "version": version
+		expand props
 	}
 }
 
@@ -55,7 +70,7 @@ jar {
 	inputs.property "projectName", projectName
 
 	from("LICENSE") {
-		rename { "${it}_$projectName"}
+		rename { "${it}_$projectName" }
 	}
 }
 

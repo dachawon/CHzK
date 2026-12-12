@@ -5,23 +5,23 @@
 	"name": "CHzK",
 	"description": "This mod displays Chzzk(by NAVER) chat as an in-game chat in Minecraft.",
 	"authors": [
-		"nextIra999"
+		"Dachawon"
 	],
 	"contact": {
-		"homepage": "https://nextira999.github.io/chzk",
-		"sources": "https://github.com/nextira999/CHzK"
+		"homepage": "https://dachawon.github.io/chzk",
+		"sources": "https://github.com/dachawon/CHzK"
 	},
 	"license": "MIT",
 	"icon": "assets/chzk/icon.png",
 	"environment": "client",
 	"entrypoints": {
 		"client": [
-			"io.github.nextira999.CHzK"
+			"io.github.dachawon.CHzK"
 		]
 	},
 	"depends": {
 		"fabricloader": ">=0.19.2",
-		"minecraft": "~26.1",
+		"minecraft": "${minecraft_dependency}",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
