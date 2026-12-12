@@ -18,7 +18,7 @@ CHzk(이하 '치즈크' 혹은 '치직')은 마인크래프트 채팅에 치지�
 현재 지원하는 기능은 아래와 같습니다.
 
 - 실시간 채팅 연동
-- 후원 채팅 연동 (지원 예정)
+- 후원 채팅 연동 
 - 구독 채팅 연동 (지원 예정)
 
 ## 사용 방법
@@ -49,11 +49,11 @@ CHzk(이하 '치즈크' 혹은 '치직')은 마인크래프트 채팅에 치지�
 
 ## 라이선스
 
-모든 소스코드는 MIT 라이선스로 지원됩니다. 자세한 내용은 [LICENSE](https://github.com/nextira999/CHzK/blob/main/LICENSE)를 참고해 주세요.
+모든 소스코드는 MIT 라이선스로 지원됩니다. 자세한 내용은 [LICENSE](https://github.com/dachawon/CHzK/blob/main/LICENSE)를 참고해 주세요.
 
 ## 오류 제보 및 의견
 
-오류를 제보하거나, 개발에 의견을 제시하고자 하신다면 [이슈](https://github.com/nextira999/CHzK/issues)에 남겨주세요.
+오류를 제보하거나, 개발에 의견을 제시하고자 하신다면 [이슈](https://github.com/dachawon/CHzK/issues)에 남겨주세요.
 
 --- 
 
@@ -101,8 +101,8 @@ This is not officially supported at this time and has not been tested.
 
 ## License
 
-All source code is licensed under the MIT License. For more details, please refer to [LICENSE](https://github.com/nextira999/CHzK/blob/main/LICENSE).
+All source code is licensed under the MIT License. For more details, please refer to [LICENSE](https://github.com/dachawon/CHzK/blob/main/LICENSE).
 
 ## Bug Reports and Feedback
 
-If you wish to report a bug or provide feedback on development, please leave a [Issues](https://github.com/nextira999/CHzK/issues).
+If you wish to report a bug or provide feedback on development, please leave a [Issues](https://github.com/dachawon/CHzK/issues).
